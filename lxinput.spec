@@ -9,10 +9,10 @@
 Summary:	Configure keyboard and mouse
 Name:		lxinput
 Version:	0.3.6
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		Graphical desktop/Other
-Url:		https://www.lxde.org
+Url:		https://github.com/lxde/lxinput
 #Source0:	http://sourceforge.net/lxde/%{name}-%{version}.tar.xz
 Source0:	https://github.com/lxde/lxinput/archive/%{?snapshot:%{commit}}%{!?snapshot:%{version}}/%{name}-%{?snapshot:%{commit}}%{!?snapshot:%{version}}.tar.gz
 BuildRequires:	autoconf
